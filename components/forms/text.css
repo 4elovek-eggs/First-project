@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+:root {
+    --text-color: #495057;
+    --border-color: #DDE2E5;
+    font-family: 'Inter';
+}
+.input {
+    column-gap: 30px;
+	display: flex;
+    max-width: 730px;
+    height: auto;
+    flex-wrap: wrap;
+}
+.input__placeholder, .input__focus{
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+}
+.input__label {
+    width: fit-content;
+    display: flex;
+    margin: 0;
+    color: #999999;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 4%;
+}
+.input__text {
+    display: flex;
+	width: 350px; /* Set a fixed width */
+    padding: 15px; /* Add padding inside the input */
+    margin-bottom: 15px; /* Add space below the input */
+    border: 1px solid var(--border-color); /* Add a border */
+    border-radius: 8px; /* Round the corners */
+    font-size: 20px; /* Set font size */
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    color: var(--text-color);
+}
+.input__text::placeholder {
+    color: #DDE2E5;
+}
+.input__text:focus {
+    border: 1px solid #4263EB;
+    outline: none;
+    box-shadow: 0 0 5px #4264eb73;
+}
+.input__focus .input__text {
+    border: 1px solid #4263EB;
+    outline: none;
+    box-shadow: 0 0 5px #4264eb73;
+}

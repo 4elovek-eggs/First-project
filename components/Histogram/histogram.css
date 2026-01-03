@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import '/CSS/main.css';
+
+* {
+	margin: 0;
+	font-family: 'Inter';
+}
+body {
+	display: flex;
+	flex-direction: column;
+}
+.main {
+	display: flex;
+}
+.histogram {
+	padding: 22px;
+	width: 354px;
+	height: 185px;
+	border: 1px solid #ACB5BD;
+	border-radius: 6px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	box-sizing: border-box;
+}
+.histogram__head {
+	
+	.histogram__text {
+		font-weight: 400;
+		font-size: 16px;
+		line-height: 24px;
+	}
+	.histogram__number {
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 26px;
+	}
+}
+.hitogram__link__text {
+	text-decoration: none;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+}
+.histogram__graph {
+	width: 100%;
+	height: 50px;
+	align-self: flex-end;
+	display: flex;
+	align-items: end;
+	gap: 1px;
+	.graph {
+		width: 9px;
+		background-color: #4263EB;
+		font-size: 0;
+	}
+	.histogram__graph__1 {
+		height: 100%;
+	}
+	.histogram__graph__2 {
+		height: 70%;
+	}
+	.histogram__graph__3 {
+		height: 50%;
+	}
+	.histogram__graph__4 {
+		height: 80%;
+	}
+	.histogram__graph__5 {
+		height: 50%;
+	}
+	.histogram__graph__6 {
+		height: 70%;
+	}
+	.histogram__graph__7 {
+		height: 80%;
+	}
+	.histogram__graph__8 {
+		height: 100%;
+	}
+	.histogram__graph__9 {
+		height: 10%;
+	}
+	.histogram__graph__10 {
+		height: 20%;
+	}
+	.histogram__graph__11 {
+		height: 60%;
+	}
+	.histogram__graph__12 {
+		height: 70%;
+	}
+	.histogram__graph__13 {
+		height: 75%;
+	}
+	.histogram__graph__14 {
+		height: 10%;
+	}
+	.histogram__graph__15 {
+		height: 15%;
+	}
+	.histogram__graph__16 {
+		height: 40%;
+	}
+	.histogram__graph__17 {
+		height: 60%;
+	}
+	.histogram__graph__18 {
+		height: 80%;
+	}
+	.histogram__graph__19 {
+		height: 60%;
+	}
+	.histogram__graph__20 {
+		height: 50%;
+	}
+	.histogram__graph__21 {
+		height: 90%;
+	}
+	.histogram__graph__22 {
+		height: 75%;
+	}
+	.histogram__graph__23 {
+		height: 10%;
+	}
+	.histogram__graph__24 {
+		height: 30%;
+	}
+	.histogram__graph__25 {
+		height: 60%;
+	}
+	.histogram__graph__26 {
+		height: 90%;
+	}
+	.histogram__graph__27 {
+		height: 10%;
+	}
+	.histogram__graph__28 {
+		height: 30%;
+	}
+	.histogram__graph__29 {
+		height: 10%;
+	}
+	.histogram__graph__30 {
+		height: 60%;
+	}
+	.histogram__graph__31 {
+		height: 80%;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	header.header {
+		height: 90px;
+		background-color: #F9FAFC;
+		width: 100%;
+		border: none;
+	}
+	h1 {
+		display: none;
+	}
+	main.main {
+		background-color: white;
+	}
+	.histogram::before {
+		position: absolute;
+		content: 'Histogram';
+		top: -40px;
+		left: 0;
+		font-family: 'Inter';
+		font-weight: 400;
+		font-size: 20px;
+		line-height: 26px;
+		color: #495057;
+	}
+	.histogram {
+		margin-top: 50px;
+		position: relative;
+		width: 343px;
+		height: 180px;
+	}
+}

@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+	margin: 0 auto;
+}
+body {
+	overflow: hidden 
+}
+#open__modal {
+	color: white;
+	width: 189px;
+	height: 48px;
+	font-family: 'Roboto';
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 100%;
+	background-color: #4263EB;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+}
+.modal__blok {
+	/* display: none; */
+	position: fixed;
+	background-color: rgb(0, 0, 0, 0.2);
+	display: flexbox;
+	align-content: center;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+}
+.modal #close__modal {
+	position: absolute;
+	right: 10px;
+	top: 10px;
+	background: none;
+	border: none;
+	cursor: pointer;
+}
+.modal {
+	position: relative;
+	padding: 30px;
+	box-sizing: border-box;
+	background-color: #fff;
+	width: 428px;
+	height: 294px;
+	box-sizing: border-box;
+	border-radius: 8px;
+}
+.modal .madal__title {
+	padding-bottom: 20px;
+	color: #334D6E;
+	font-weight: 600;
+	font-size: 20px;
+	line-height: 24px;
+	font-family: 'Inter';
+	letter-spacing: 0px;
+}
+.modal .modal__text {
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 24px;
+	font-family: 'Inter';
+	color: #495057;
+	letter-spacing: 0%;
+}

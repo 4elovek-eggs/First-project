@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+.checkbox {
+	display: flex;
+}
+.checkbox__input {
+	position: absolute;
+	opacity: 0;
+	left: -100vw;
+}
+.checkbox__state {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding-bottom: 10px;
+	cursor: pointer;
+}
+.checkbox__control {
+	width: 28px;
+	height: 28px;
+	border: 1px solid #DDE2E5;
+	border-radius: 4px;
+	justify-items: center;
+	align-content: center;
+	-webkit-transition: .4s;
+	transition: .4s;
+}
+.checkbox__icon {
+	display: flex;
+	opacity: 0;
+}
+.checkbox__title {
+	box-sizing: border-box;
+	border-bottom: 2px solid transparent;
+	font-family: 'Inter';
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+	color: #495057;
+}
+.checkbox__input:checked ~ .checkbox__state .checkbox__control {
+	border:1px solid #4263EB;
+	background-color: #4263EB;
+}
+.checkbox__input:checked ~ .checkbox__state .checkbox__control .checkbox__icon{
+	opacity: 1;
+	-webkit-transition: .4s;
+	transition: .4s;
+}
+.checkbox__input:focus ~ .checkbox__state .checkbox__title {
+	border-bottom: 2px solid #495057;
+}

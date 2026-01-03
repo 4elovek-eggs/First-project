@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+* {
+	margin: 0;
+  	background: #F9FAFC;
+}
+.page .header {
+	border: none;
+}
+.elements {
+	display: grid;
+	grid-template-columns: 230px 1fr;
+	grid-column-gap: 50px;
+	margin-left: 30px;
+	margin-right: 30px;
+}
+.elements__menu .elements__menu__group:nth-child(2n) {
+	margin-bottom: 30px;
+	margin-top: 30px;
+}
+.elements .elements__menu .elements__menu__group h3 {
+	font-family: 'Inter';
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 26px;
+	letter-spacing: 0%;
+	color: #000000;
+	padding-bottom: 10px;
+}
+.elements .elements__menu .elements__menu__group p {
+	font-family: 'Inter';
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 22px;
+	letter-spacing: 0%;
+	color: #212429;
+}
+.elements .elements__main {
+	display: flexbox;
+	flex-direction: column;
+	padding: 20px;
+	border-radius: 12px;
+	background: #fff;
+	box-shadow: 0px 2px 4px 0px #2124290D;
+}
+.elements .elements__main .elements__main__top {
+	border-bottom: 1px solid #DDE2E5;
+	height: 240px;
+	background-color: #fff;
+}

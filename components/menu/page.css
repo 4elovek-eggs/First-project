@@ -1,0 +1,11 @@
+.page {
+	display: grid;
+	grid-template-rows: auto 1fr auto;
+	height: 100%;
+	grid-row-gap: 36px;
+}
+.main {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	grid-column-gap: 56px;
+}

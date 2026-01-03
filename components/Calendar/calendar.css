@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+* {
+	margin: 0 auto;
+}
+.calendar__wraper {
+	padding-bottom: 100%;
+	position: relative;
+}
+.calendar__input {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	box-sizing: border-box;
+	display: grid;
+	place-items: center;
+	grid-template-columns: repeat(7 , 1fr);
+	grid-template-rows: repeat(7 , 1fr);
+}
+.calendar__input .day {
+	font-family: 'Inter';
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 20px;
+	color: #90A0B7;
+	text-align: center;
+}
+.calendar__input .date {
+	font-family: 'Source Sans 3';
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 20px;
+	color: #334D6E;
+}
+.calendar__input .date__color {
+	color: white;
+	background-color: #4263EB;
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	align-content: center;
+}
+.calendar__input .date__range {
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	align-content: center;
+	background-color: #a0b1f55d;
+}
+.caledar {
+	padding: 24px;
+	max-width: 304px;
+	max-height: 324px;
+	box-sizing: border-box;
+	border: 1px solid #ACB5BD;
+	border-radius: 6px;
+}
+.caledar h4 {
+	padding-bottom: 14px;
+	font-family: 'Inter';
+	font-weight: 600;
+	font-size: 20px;
+	line-height: 20px;
+	color: #334D6E;
+	text-align: center;
+}

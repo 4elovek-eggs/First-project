@@ -1,0 +1,19 @@
+.control__disabled {
+	background-color: #DDE2E5;
+}
+.control__disabled .checkbox__icon {
+	display: none;
+}
+.title__disabled {
+	color: #DDE2E5;
+}
+.toggle__control__disabled {
+	background-color:#DDE2E5;
+}
+.toggle__control__disabled::before {
+	background-color:#ACB5BD;
+
+}
+.elements__checkbox, .elements__radio, .elements__toggle{
+	width: fit-content;
+}

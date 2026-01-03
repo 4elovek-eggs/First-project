@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.tooltip { 
+	display: inline-block;
+	position: relative;
+	width: 24px;
+	height: 24px;
+}
+.tooltip__trigger {
+	fill: #212429;
+	width: inherit;
+	height: inherit;
+	border-radius: 50%;
+}
+.tooltip__text {
+	display: none;
+	position: absolute;
+	background-color: #4263EB;
+	padding: 10px 20px;
+	color: white;
+	border-radius: 10px;
+	font-family: 'Inter';
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 24px;
+	left: 50%;
+	bottom: calc(100% + 6px);
+	transform: translateX(-50%);
+	text-wrap: nowrap;
+}
+.tooltip__text::after {
+	content:'';
+	border: 10px solid transparent;
+	border-top: 5px solid #4263EB;
+	position: absolute;
+	top: 100%;
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+.tooltip__trigger:hover {
+	cursor: help;
+	fill: #ff0000;
+}
+.tooltip__trigger:hover ~ .tooltip__text {
+	display: block;
+}

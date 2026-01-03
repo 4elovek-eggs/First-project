@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&display=swap');
+.main__accordion {
+	display: flex;
+	justify-content: center;
+}
+.accordion {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	height: 275px;
+	justify-content: flex-start;
+}
+.accordion .accordion__item {
+	width: 730px;
+	border: 1px solid #ACB5BD;
+	border-radius: 8px;
+	box-sizing: border-box;
+	padding: 20px; 
+	font-family: 'Inter';
+	margin-bottom: 8px;
+	background: #fff;
+}
+.accordion .accordion__item:last-child {
+	margin-bottom: 0;
+}
+.accordion__item .accordion__summary {
+	display: inline-flex;
+	justify-content: space-between;
+	width: 100%;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+	color: #212429;
+	position: relative;
+}
+.accordion__item .accordion__summary:hover {
+	cursor: pointer;
+}
+.accordion__vector {
+	width: 16px;
+	height: 8px;
+	transform: rotate(180deg);
+	transition: 0.3s;
+}
+details[open] .accordion__vector{
+	transform: none;
+}
+.accordion__item .accordion__summary::marker {
+	content:'';
+}
+.accordion__item .accordion__inner {
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+	color: #495057;
+	margin: 0;
+	padding-top: 15px;
+}

@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+.radio {
+	display: flex;
+}
+.radio__input {
+	position: absolute;
+	opacity: 0;
+	left: -100vw;
+}
+.radio__state {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding-bottom: 10px;
+	cursor: pointer;
+}
+.radio__control {
+	width: 28px;
+	height: 28px;
+	border: 1px solid #DDE2E5;
+	border-radius: 1em;
+	justify-items: center;
+	align-content: center;
+	box-sizing: border-box;
+	-webkit-transition: .4s;
+	transition: .4s;
+}
+.radio__icon {
+	display: flex;
+	opacity: 0;
+	left: -100vw;
+}
+.radio__title {
+	box-sizing: border-box;
+	border-bottom: 2px solid transparent;
+	font-family: 'Inter';
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 24px;
+	color: #495057;
+}
+.radio__input:checked ~ .radio__state .radio__control {
+	border:2px solid #4263EB;
+	-webkit-transition: 0s;
+	transition: 0s;
+}
+.radio__input:checked ~ .radio__state .radio__control .radio__icon{
+	opacity: 1;
+	left: 0;
+	-webkit-transition: .7s;
+	transition: .7s;
+}
+.radio__input:focus ~ .radio__state .radio__title {
+	border-bottom: 2px solid #495057;
+}

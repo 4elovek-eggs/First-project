@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,237;1,237&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.main__cards {
+	gap: 30px;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(350px,1fr));
+	margin-left: 30px;
+	margin-right: 30px;
+}
+.main__cards a {
+	text-decoration: none;
+	color: black;
+}
+.card__img {
+	overflow: hidden;
+	object-fit: cover;
+	align-self: center;
+	justify-self: center;
+}
+.card__inner {
+	align-self: self-start;
+	justify-self: center;
+	font-size: 21px;
+	font-weight: 500;
+	font-family: 'Roboto';
+}
+.card__comment {
+	/* align-self: self-start; */
+	justify-self: center;
+	font-size: 16px;
+	font-weight: 400;
+	font-family: 'Roboto';
+}
+.card {
+	height: 367px;
+	width: 350px;
+	background-color: white;
+	display: grid;
+	grid-template-rows: 1fr 80px;
+	grid-template-areas: "img"
+						 "card__inner";
+	border: 1px solid #DDE2E5;
+	border-bottom: 3px solid #DDE2E5;
+	border-radius: 12px;
+	box-sizing: border-box;
+}
+@media screen and (max-width: 768px) {
+	.main__cards {
+		gap: 15px;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(2, 164px);
+	}
+	.card {
+		margin: 0;
+		padding: 0;
+		height: 210px;
+		width: inherit;
+	}
+	.main__cards a {
+		width: 164px;
+	}
+	.card__img {
+	width: 164px;
+	height: 164px;
+	object-fit:contain;
+	align-self: center;
+	justify-self: center;
+	}
+	.card__inner {
+	font-weight: 400;
+	font-size: 1.1em;
+	line-height: 24px;
+	letter-spacing: 0%;
+	color: #212429;
+	text-align: center;
+	padding-bottom: 10px;
+	}
+	.card__comment {
+	/* align-self: self-start; */
+	justify-self: center;
+	font-size: 16px;
+	font-weight: 400;
+	font-family: 'Roboto';
+	}
+}
